@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshmi Builds — Project Library</title>
+  <meta name="description" content="A curated library of real-world coding projects with source code. Pick one, open the GitHub repo, and start building." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ── Header ─────────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Lakshmi Builds home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+          <path d="M16 2 3 9v14l13 7 13-7V9L16 2Z" fill="url(#lb-grad)" />
+          <path d="m11 21 5-11 5 11-5-2.6L11 21Z" fill="#1c150a" />
+          <defs>
+            <linearGradient id="lb-grad" x1="3" y1="2" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFC01E" /><stop offset="1" stop-color="#FF6A00" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-name">Lakshmi<span class="brand-name-accent">Builds</span></span>
+    </a>
+    <nav class="header-nav">
+      <a href="#projects">Projects</a>
+      <a href="#contribute">Contribute</a>
+      <a class="header-cta" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ── Hero ─────────────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="eyebrow">⚡ 100 projects · 8 tracks · pick one &amp; build</span>
+        <h1 class="hero-title">
+          100 projects to build,
+          <span class="shimmer">with the code included</span>
+        </h1>
+        <p class="hero-sub">
+          Real, ready-to-build projects across 8 tracks. Read the short summary, click any card,
+          and go straight to its code on GitHub.
+        </p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num" id="stat-projects">0</span><span class="stat-label">Projects</span></div>
+          <div class="stat"><span class="stat-num" id="stat-cats">0</span><span class="stat-label">Categories</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Open source</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Tech-tag marquee ─────────────────────────────────────────────── -->
+    <div id="marquee" class="marquee" aria-hidden="true"></div>
+
+    <!-- ── Controls ─────────────────────────────────────────────────────── -->
+    <section id="projects" class="controls">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search projects…" autocomplete="off" aria-label="Search projects" />
+      </div>
+      <div id="filters" class="filters" role="tablist" aria-label="Filter by category"></div>
+    </section>
+
+    <!-- ── Project grid ─────────────────────────────────────────────────── -->
+    <section class="grid-section">
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden>
+        <span class="empty-emoji">🔍</span>
+        <p>No projects found in this category.</p>
+      </div>
+    </section>
+
+    <!-- ── Contribute ───────────────────────────────────────────────────── -->
+    <section id="contribute" class="contribute">
+      <div class="contribute-head">
+        <h2>Want to contribute?</h2>
+        <p>Found a better repo or built your own version? Add it to the growing developer community in five steps.</p>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step-num">1</span><h3>Fork the repository</h3><p>Grab your own copy of the Lakshmi Builds project list.</p></li>
+        <li class="step"><span class="step-num">2</span><h3>Star this repo</h3><p>Show some love so more builders can find it.</p></li>
+        <li class="step"><span class="step-num">3</span><h3>Create an issue</h3><p>Describe the project you want to add or improve.</p></li>
+        <li class="step"><span class="step-num">4</span><h3>Create a pull request</h3><p>Submit your project with its title, category and GitHub link.</p></li>
+        <li class="step"><span class="step-num">5</span><h3>Wait for approval</h3><p>We review, merge, and your project goes live. 🎉</p></li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- ── Footer ─────────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-name">Lakshmi<span class="brand-name-accent">Builds</span></span>
+      <p>Real projects. Real code. Zero fluff.</p>
+    </div>
+    <p class="footer-copy">© 2026 Lakshmi Builds. Project links point to their original open-source authors on GitHub.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
